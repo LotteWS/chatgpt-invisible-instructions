@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "ChatGPT 输入框自动插入不可见指令",
+  "author": "LotteWS",
+  "version": "0.2.0",
+  "description": "提前插入指令，隐藏编辑区内的前缀，仅在输入框旁显示对号。",
+  "permissions": ["storage"],
+  "content_scripts": [{
+    "matches": ["https://chatgpt.com/*"],
+    "js": ["core.js", "content.js"],
+    "run_at": "document_idle"
+  }]
+}
